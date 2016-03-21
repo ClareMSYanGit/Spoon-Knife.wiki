@@ -1,5 +1,4 @@
-Welcome to the Spoon-Knife wiki!
+###Welcome to the Spoon-Knife wiki!
 
 
-啊哈？？？
-/g
+This repo is for demonstration purposes only.
